@@ -1,0 +1,24 @@
+{
+  "name": "cctv-attendance-postgres",
+  "version": "1.0.0",
+  "description": "Standalone CCTV in-time attendance API with PostgreSQL and monthly roster fallback",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:schema": "node src/runSchema.js",
+    "db:seed": "node src/seed.js",
+    "test": "jest --runInBand"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.7",
+    "supertest": "^7.0.0"
+  }
+}
